@@ -236,7 +236,7 @@ export class DriverTestRunner {
           case 'arrowQuickKeyNavOff':
             await this.pressKeysToToggleSetting(
               ATKey.sequence(ATKey.chord(ATKey.key('left'), ATKey.key('right'))),
-              VOSettingResponses.quickNavOn
+              VOSettingResponses.quickNavOff
             );
             break;
           case 'singleQuickKeyNavOn':
@@ -252,7 +252,7 @@ export class DriverTestRunner {
               ATKey.sequence(
                 ATKey.chord(ATKey.key('control'), ATKey.key('option'), ATKey.key('q'))
               ),
-              VOSettingResponses.singleKeyQuickOff
+              VOSettingResponses.singleKeyQuickNavOff
             );
             break;
           case 'defaultMode':
